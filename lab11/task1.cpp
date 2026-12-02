@@ -121,4 +121,5 @@ int main() {
     std::cout << "binary: index " << binaryIndex << ", steps " << binarySteps << '\n';
 
     return 0;
+
 }
