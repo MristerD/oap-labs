@@ -44,4 +44,5 @@ int main()
               << std::setw(kColWidth) << heightA << '\n';
 
     return 0;
+
 }
