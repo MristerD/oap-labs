@@ -34,4 +34,5 @@ int main() {
     std::cout << "P = " << product << '\n';
 
     return 0;
+
 }
