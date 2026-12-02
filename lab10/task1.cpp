@@ -80,4 +80,5 @@ int main() {
     std::cout << "avg = " << avg << ", close = " << closeCount << '\n';
 
     return 0;
+
 }
