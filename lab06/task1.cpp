@@ -50,4 +50,5 @@ int main() {
         << below << " / " << inside << " / " << above << '\n';
 
     return 0;
+
 }
